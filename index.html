@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Você, Meu Amor ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Tela de Espera (Bloqueada) -->
+    <div id="waiting-screen" class="screen">
+        <div class="card">
+            <div class="photo-container">
+                <!-- Using the sunset photo for main waiting screen -->
+                <img src="main-photo.jpeg" alt="Meu Amor" class="main-photo">
+            </div>
+            <h1 class="main-title">Eu te amo, Mendes ❤️</h1>
+            <div class="daily-message" id="daily-message"></div>
+            <div class="countdown">
+                <h2>Faltam apenas:</h2>
+                <div class="countdown-timer" id="countdown">
+                    <div class="time-unit">
+                        <span class="time-value" id="days">00</span>
+                        <span class="time-label">dias</span>
+                    </div>
+                    <div class="time-unit">
+                        <span class="time-value" id="hours">00</span>
+                        <span class="time-label">horas</span>
+                    </div>
+                </div>
+                <p class="unlock-date">Até o seu dia especial: 07/02/2026</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Conteúdo Liberado (Após 07/02/2026) -->
+    <div id="unlocked-content" class="screen hidden">
+        <div class="card">
+            <h1 class="main-title">Feliz Aniversário, Meu Amor! 🎉❤️</h1>
+            
+           <!-- Carta Romântica -->
+<div class="love-letter">
+    <p>Meu amor,</p>
+
+    <p>
+        Hoje é um dia muito especial, o dia em que você nasceu e tornou o mundo um pouco melhor só por existir.
+        Quero começar desejando que este novo ano da sua vida venha com paz, saúde, amor e muitos motivos para sorrir,
+        porque você merece tudo isso e muito mais.
+    </p>
+
+    <p>
+        Quero também aproveitar esse momento para abrir meu coração e pedir desculpa pelas minhas falhas.
+        Sei que errei, sei que em alguns momentos não fui como você merecia, e reconheço que palavras não apagam atitudes,
+        mas são elas que me permitem ser sincero e assumir a responsabilidade pelo que fiz ou deixei de fazer.
+    </p>
+
+    <p>
+        Nunca foi falta de sentimento. Pelo contrário. Às vezes a gente erra justamente por não saber lidar com o que sente,
+        e eu estou aprendendo com isso. Aprendendo a ser melhor, a ouvir mais, a agir com mais cuidado e a valorizar ainda
+        mais quem é importante para mim.
+    </p>
+
+    <p>
+        Que você seja sempre essa mulher alegre, com esse sorriso que ilumina tudo ao redor,
+        e que todos amam ter por perto.
+    </p>
+
+    <p>
+        Você é uma pessoa incrível, forte, especial e cheia de luz.
+        Sou grato por tudo o que vivi ao seu lado e por tudo o que você representa na minha vida.
+        Independentemente de qualquer coisa, desejo do fundo do coração que você seja muito feliz,
+        hoje e sempre.
+    </p>
+
+    <p>
+        Que este aniversário marque um recomeço bonito, leve e cheio de esperança.
+        Estarei torcendo por você, sempre.
+    </p>
+
+    <p class="letter-signature">
+        Com carinho,<br>
+        <strong>Michel Henrique</strong> ❤️⚡
+    </p>
+</div>
+
+
+            <!-- Carrossel de Fotos -->
+            <div class="carousel-section">
+                <h2 class="section-title">Eu Amo, Amar Você</h2>
+                <div class="carousel">
+                    <button class="carousel-btn prev" id="prev-btn">‹</button>
+                    <div class="carousel-container">
+                        <!-- Added 7th photo to carousel -->
+                        <img src="photo1.jpeg" alt="Nosso momento na piscina" class="carousel-image active" data-index="0">
+                        <img src="photo2.jpeg" alt="Você linda" class="carousel-image" data-index="1">
+                        <img src="photo3.jpeg" alt="Sua selfie maravilhosa" class="carousel-image" data-index="2">
+                        <img src="photo4.jpeg" alt="Você no espelho" class="carousel-image" data-index="3">
+                        <img src="photo5.JPEG" alt="Você no carro" class="carousel-image" data-index="4">
+                        <img src="photo6.jpeg" alt="Você radiante" class="carousel-image" data-index="5">
+                        <img src="photo7.jpeg" alt="Você deslumbrante" class="carousel-image" data-index="6">
+                    </div>
+                    <button class="carousel-btn next" id="next-btn">›</button>
+                </div>
+                <div class="carousel-dots" id="carousel-dots"></div>
+            </div>
+
+            <!-- Spotify player section -->
+            <div class="music-section">
+                <h2 class="section-title">❤️🎶</h2>
+                <iframe 
+                    style="border-radius:12px" 
+                    src="https://open.spotify.com/embed/track/0bAtYUcHyGlOj5R3eNjHhA?utm_source=generator" 
+                    width="100%" 
+                    height="352" 
+                    frameBorder="0" 
+                    allowfullscreen="" 
+                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+
+        <!-- Player de Música -->
+        <audio id="background-music" loop>
+            <source src="music/romantic-song.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
